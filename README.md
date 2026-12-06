@@ -10,13 +10,7 @@
 
 \<p align="center">   \<strong>CYBERSECURITY | SECURITY OPERATIONS | ETHICAL HACKING | DIGITAL FORENSICS | TECHNOLOGY EDUCATION\</strong> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Elvis-Mentor-Digital](https://github.com/Elvis-Mentor-Digital)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Elvis--Mentor--Digital-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Elvis--Mentor--Digital-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-00D4FF?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Focus-Cybersecurity-00D4FF?style=for-the-badge\&logo=shield\&logoColor=white)" alt="Cybersecurity" />
-&#x20; \<img src="[https://img.shields.io/badge/Learning-ISC2%20CC%20Pathway-0052CC?style=for-the-badge&logo=isc2&logoColor=white](https://img.shields.io/badge/Learning-ISC2%20CC%20Pathway-0052CC?style=for-the-badge\&logo=isc2\&logoColor=white)" alt="ISC2 CC Learning Pathway" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/Elvis-Mentor-Digital](https://github.com/Elvis-Mentor-Digital)">     \<img src="[https://img.shields.io/badge/GitHub-Elvis--Mentor--Digital-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Elvis--Mentor--Digital-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-00D4FF?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Focus-Cybersecurity-00D4FF?style=for-the-badge\&logo=shield\&logoColor=white)" alt="Cybersecurity" />   \<img src="[https://img.shields.io/badge/Learning-ISC2%20CC%20Pathway-0052CC?style=for-the-badge&logo=isc2&logoColor=white](https://img.shields.io/badge/Learning-ISC2%20CC%20Pathway-0052CC?style=for-the-badge\&logo=isc2\&logoColor=white)" alt="ISC2 CC Learning Pathway" /> \</p>
 
 ---
 
@@ -44,13 +38,7 @@ My ultimate goal is to develop into a competent cybersecurity professional who c
 
 ## 🎯 PROFESSIONAL IDENTITY
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Cybersecurity-Analyst-00D4FF?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Cybersecurity-Analyst-00D4FF?style=for-the-badge\&logo=shield\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SOC-Analyst-0052CC?style=for-the-badge&logo=security&logoColor=white](https://img.shields.io/badge/SOC-Analyst-0052CC?style=for-the-badge\&logo=security\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ethical-Hacking-00A86B?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical-Hacking-00A86B?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Digital-Forensics-7B2CBF?style=for-the-badge&logo=files&logoColor=white](https://img.shields.io/badge/Digital-Forensics-7B2CBF?style=for-the-badge\&logo=files\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tech-Educator-FF8C00?style=for-the-badge&logo=googleclassroom&logoColor=white](https://img.shields.io/badge/Tech-Educator-FF8C00?style=for-the-badge\&logo=googleclassroom\&logoColor=white)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Cybersecurity-Analyst-00D4FF?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Cybersecurity-Analyst-00D4FF?style=for-the-badge\&logo=shield\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SOC-Analyst-0052CC?style=for-the-badge&logo=security&logoColor=white](https://img.shields.io/badge/SOC-Analyst-0052CC?style=for-the-badge\&logo=security\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Ethical-Hacking-00A86B?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical-Hacking-00A86B?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Digital-Forensics-7B2CBF?style=for-the-badge&logo=files&logoColor=white](https://img.shields.io/badge/Digital-Forensics-7B2CBF?style=for-the-badge\&logo=files\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tech-Educator-FF8C00?style=for-the-badge&logo=googleclassroom&logoColor=white](https://img.shields.io/badge/Tech-Educator-FF8C00?style=for-the-badge\&logo=googleclassroom\&logoColor=white)" /> \</p>
 
 | Professional Area         | Focus                                                             |
 | ------------------------- | ----------------------------------------------------------------- |
@@ -109,20 +97,11 @@ I am continuously developing my knowledge and practical skills across the follow
 
 I am exploring and building practical experience with technologies used in cybersecurity, system administration, programming, and security operations.
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,kali,bash,python,windows,git,github,vscode,docker](https://skillicons.dev/icons?i=linux,kali,bash,python,windows,git,github,vscode,docker)" alt="Technology Stack" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=linux,kali,bash,python,windows,git,github,vscode,docker](https://skillicons.dev/icons?i=linux,kali,bash,python,windows,git,github,vscode,docker)" alt="Technology Stack" /> \</p>
 
 ### Cybersecurity Tools
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge](https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Metasploit-Security%20Testing-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-Security%20Testing-2596CD?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Splunk-SIEM-000000?style=for-the-badge&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-SIEM-000000?style=for-the-badge\&logo=splunk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Autopsy-Digital%20Forensics-444444?style=for-the-badge](https://img.shields.io/badge/Autopsy-Digital%20Forensics-444444?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge](https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Metasploit-Security%20Testing-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-Security%20Testing-2596CD?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Splunk-SIEM-000000?style=for-the-badge&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-SIEM-000000?style=for-the-badge\&logo=splunk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Autopsy-Digital%20Forensics-444444?style=for-the-badge](https://img.shields.io/badge/Autopsy-Digital%20Forensics-444444?style=for-the-badge)" /> \</p>
 
 *These tools represent my learning and development interests. I continue to build practical proficiency through hands-on exercises, labs, and projects.*
 
@@ -218,11 +197,7 @@ I am open to:
 - Cybersecurity research and practical exercises.
 - Professional networking and development opportunities.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Elvis-Mentor-Digital](https://github.com/Elvis-Mentor-Digital)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/Elvis-Mentor-Digital](https://github.com/Elvis-Mentor-Digital)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
 
 ---
 
